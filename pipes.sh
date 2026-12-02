@@ -1,4 +1,9 @@
 #!/usr/bin/env bash
+
+#Bachir Aoude
+#Final Exam 12/2/2026
+
+
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
 #
